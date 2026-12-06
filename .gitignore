@@ -5,6 +5,8 @@
 
 # build
 /build
+/dist
+/public/pdfjs
 
 # misc
 .DS_Store
